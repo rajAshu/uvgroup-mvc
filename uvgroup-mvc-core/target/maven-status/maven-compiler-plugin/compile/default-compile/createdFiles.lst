@@ -1,0 +1,17 @@
+com\uvgroup\mvc\core\data\impl\package-info.class
+com\uvgroup\mvc\core\data\api\package-info.class
+com\uvgroup\mvc\core\domain\package-info.class
+com\uvgroup\mvc\core\domain\TodoItem.class
+com\uvgroup\mvc\core\data\api\UserDataService.class
+com\uvgroup\mvc\core\service\impl\TodoServiceImpl.class
+com\uvgroup\mvc\core\domain\User.class
+com\uvgroup\mvc\core\domain\Priority.class
+com\uvgroup\mvc\core\service\api\UserService.class
+com\uvgroup\mvc\core\service\api\TodoService.class
+com\uvgroup\mvc\core\service\api\package-info.class
+com\uvgroup\mvc\core\data\impl\TodoDataServiceImpl.class
+com\uvgroup\mvc\core\domain\TodoItemList.class
+com\uvgroup\mvc\core\service\impl\package-info.class
+com\uvgroup\mvc\core\data\impl\UserDataServiceImpl.class
+com\uvgroup\mvc\core\data\api\TodoDataService.class
+com\uvgroup\mvc\core\service\impl\UserServiceImpl.class

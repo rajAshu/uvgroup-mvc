@@ -10,6 +10,7 @@
 		<tapestry.version>5.3.8</tapestry.version>
 		<struts2.version>2.3.20</struts2.version>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+		<jakarta.servlet.version>6.0.0</jakarta.servlet.version>
 	</properties>
 	<modules>
 		<module>uvgroup-mvc-core</module>
@@ -24,11 +25,10 @@
 				<plugin>
 					<groupId>org.apache.maven.plugins</groupId>
 					<artifactId>maven-compiler-plugin</artifactId>
-					<version>3.2</version>
+					<version>3.11.0</version>
 					<configuration>
 						<verbose>true</verbose>
-						<source>17</source>
-						<target>17</target>
+						<release>21</release>
 						<showWarnings>true</showWarnings>
 					</configuration>
 				</plugin>
@@ -67,4 +67,15 @@
 			</plugins>
 		</pluginManagement>
 	</build>
+	<dependencyManagement>
+		<dependencies>
+			<!-- Jakarta EE Servlet API -->
+			<dependency>
+				<groupId>jakarta.servlet</groupId>
+				<artifactId>jakarta.servlet-api</artifactId>
+				<version>${jakarta.servlet.version}</version>
+				<scope>provided</scope>
+			</dependency>
+		</dependencies>
+	</dependencyManagement>
 </project>
