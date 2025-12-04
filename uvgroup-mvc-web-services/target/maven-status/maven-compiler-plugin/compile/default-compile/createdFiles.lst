@@ -1,8 +1,0 @@
-com\uvgroup\mvc\web\services\model\AddressBook.class
-com\uvgroup\mvc\web\services\service\api\TodoService.class
-com\uvgroup\mvc\web\services\controller\AddressBookController.class
-com\uvgroup\mvc\web\services\service\api\AddressBookService.class
-com\uvgroup\mvc\web\services\controller\IndexController.class
-com\uvgroup\mvc\web\services\service\impl\AddressBookServiceImpl.class
-com\uvgroup\mvc\web\services\service\impl\TodoServiceImpl.class
-com\uvgroup\mvc\web\services\controller\TodoController.class
