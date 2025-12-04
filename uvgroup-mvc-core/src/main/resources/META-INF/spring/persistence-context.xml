@@ -20,13 +20,11 @@
 	<!-- embedded database configuration -->
 	<!-- ======================================== -->
 
-	<bean id="todolistDataSource" class="com.zaxxer.hikari.HikariDataSource" destroy-method="close">
+	<bean id="todolistDataSource" class="org.springframework.jdbc.datasource.DriverManagerDataSource">
 		<property name="driverClassName" value="${db.driver}" />
-		<property name="jdbcUrl" value="${db.url}" />
+		<property name="url" value="${db.url}" />
 		<property name="username" value="${db.username}" />
 		<property name="password" value="${db.password}" />
-		<property name="minimumIdle" value="1" />
-		<property name="maximumPoolSize" value="5" />
 	</bean>
 
 	<jdbc:initialize-database data-source="todolistDataSource">
