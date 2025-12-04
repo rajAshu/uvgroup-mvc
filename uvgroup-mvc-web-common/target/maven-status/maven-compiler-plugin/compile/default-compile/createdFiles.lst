@@ -1,9 +1,0 @@
-com\uvgroup\mvc\web\common\form\ChangePasswordForm.class
-com\uvgroup\mvc\web\common\util\TodoListUtils.class
-com\uvgroup\mvc\web\common\form\RegistrationForm.class
-com\uvgroup\mvc\web\common\form\LoginForm.class
-com\uvgroup\mvc\web\common\tags\PriorityIconTag.class
-com\uvgroup\mvc\web\common\tags\StatusStyleTag.class
-com\uvgroup\mvc\web\common\tags\StatusLabelTag.class
-com\uvgroup\mvc\web\common\util\TodoListUtils$1.class
-com\uvgroup\mvc\web\common\tags\HighlightTag.class

@@ -1,14 +1,14 @@
 package com.uvgroup.mvc.web.interceptors;
 
-import javax.servlet.http.HttpServletRequest;
-import javax.servlet.http.HttpServletResponse;
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletResponse;
 
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.web.servlet.handler.HandlerInterceptorAdapter;
+import org.springframework.web.servlet.HandlerInterceptor;
 
 import com.uvgroup.mvc.web.util.SessionData;
 
-public class SessionCheckInterceptor extends HandlerInterceptorAdapter {
+public class SessionCheckInterceptor implements HandlerInterceptor {
 
 	@Autowired
 	private SessionData sessionData;
